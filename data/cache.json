@@ -1,0 +1,1122 @@
+{
+    "currentMatches_{\"apikey\": \"d42c82de-86c4-4c11-aa0f-939a599f009c\"}": {
+        "timestamp": 1777733623.0433748,
+        "data": {
+            "apikey": "d42c82de-86c4-4c11-aa0f-939a599f009c",
+            "data": [
+                {
+                    "id": "243c05f2-5fdf-4d55-95fa-32e9fd420803",
+                    "name": "Germany vs Austria, 4th T20I, Austria tour of Germany, 2026",
+                    "matchType": "t20",
+                    "status": "Germany opt to bat",
+                    "venue": "Bayer Uerdingen Cricket Ground, Krefeld",
+                    "date": "2026-05-02",
+                    "dateTimeGMT": "2026-05-02T13:30:00",
+                    "teams": [
+                        "Germany",
+                        "Austria"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Austria",
+                            "shortname": "AUT",
+                            "img": "https://g.cricapi.com/iapi/581-637867646191086862.webp?w=48"
+                        },
+                        {
+                            "name": "Germany",
+                            "shortname": "GER",
+                            "img": "https://g.cricapi.com/iapi/25-637877087673982104.webp?w=48"
+                        }
+                    ],
+                    "series_id": "d9a8cfd7-962e-42a0-9cf2-0640a9c0f10d",
+                    "fantasyEnabled": false,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": false
+                },
+                {
+                    "id": "d5f84b38-cd28-4902-9b93-8fef8a2ca3a2",
+                    "name": "Germany vs Austria, 3rd T20I, Austria tour of Germany, 2026",
+                    "matchType": "t20",
+                    "status": "Austria won by 7 wkts",
+                    "venue": "Bayer Uerdingen Cricket Ground, Krefeld",
+                    "date": "2026-05-02",
+                    "dateTimeGMT": "2026-05-02T08:30:00",
+                    "teams": [
+                        "Germany",
+                        "Austria"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Austria",
+                            "shortname": "AUT",
+                            "img": "https://g.cricapi.com/iapi/581-637867646191086862.webp?w=48"
+                        },
+                        {
+                            "name": "Germany",
+                            "shortname": "GER",
+                            "img": "https://g.cricapi.com/iapi/25-637877087673982104.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 211,
+                            "w": 9,
+                            "o": 20,
+                            "inning": "germany Inning 1"
+                        },
+                        {
+                            "r": 212,
+                            "w": 3,
+                            "o": 15.5,
+                            "inning": "Germany,Austria Inning 1"
+                        }
+                    ],
+                    "series_id": "d9a8cfd7-962e-42a0-9cf2-0640a9c0f10d",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "4f899f79-93a0-4e44-b151-7fda5c43157e",
+                    "name": "Germany vs Austria, 2nd T20I, Austria tour of Germany, 2026",
+                    "matchType": "t20",
+                    "status": "Germany won by 4 wkts",
+                    "venue": "Bayer Uerdingen Cricket Ground, Krefeld",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T13:30:00",
+                    "teams": [
+                        "Germany",
+                        "Austria"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Austria",
+                            "shortname": "AUT",
+                            "img": "https://g.cricapi.com/iapi/581-637867646191086862.webp?w=48"
+                        },
+                        {
+                            "name": "Germany",
+                            "shortname": "GER",
+                            "img": "https://g.cricapi.com/iapi/25-637877087673982104.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 163,
+                            "w": 7,
+                            "o": 20,
+                            "inning": "Austria Inning 1"
+                        },
+                        {
+                            "r": 165,
+                            "w": 6,
+                            "o": 16.3,
+                            "inning": "Germany Inning 1"
+                        }
+                    ],
+                    "series_id": "d9a8cfd7-962e-42a0-9cf2-0640a9c0f10d",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "7cde527e-9b85-4c57-8fb6-584e9f6b42da",
+                    "name": "Germany vs Austria, 1st T20I, Austria tour of Germany, 2026",
+                    "matchType": "t20",
+                    "status": "Germany won by 162 runs",
+                    "venue": "Bayer Uerdingen Cricket Ground, Krefeld",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T08:30:00",
+                    "teams": [
+                        "Germany",
+                        "Austria"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Austria",
+                            "shortname": "AUT",
+                            "img": "https://g.cricapi.com/iapi/581-637867646191086862.webp?w=48"
+                        },
+                        {
+                            "name": "Germany",
+                            "shortname": "GER",
+                            "img": "https://g.cricapi.com/iapi/25-637877087673982104.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 308,
+                            "w": 1,
+                            "o": 20,
+                            "inning": "Germany Inning 1"
+                        },
+                        {
+                            "r": 146,
+                            "w": 10,
+                            "o": 15.1,
+                            "inning": "Austria Inning 1"
+                        }
+                    ],
+                    "series_id": "d9a8cfd7-962e-42a0-9cf2-0640a9c0f10d",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "7d94580e-f48d-499b-b168-940b831b7ec8",
+                    "name": "Malaysia vs Indonesia, 2nd T20I, Indonesia tour of Malaysia, 2026",
+                    "matchType": "t20",
+                    "status": "Malaysia won by 12 runs",
+                    "venue": "Bayuemas Oval, Kuala Lumpur",
+                    "date": "2026-05-02",
+                    "dateTimeGMT": "2026-05-02T01:30:00",
+                    "teams": [
+                        "Malaysia",
+                        "Indonesia"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Indonesia",
+                            "shortname": "IDN",
+                            "img": "https://g.cricapi.com/iapi/614-637928918114057334.png?w=48"
+                        },
+                        {
+                            "name": "Malaysia",
+                            "shortname": "MAL",
+                            "img": "https://g.cricapi.com/iapi/625-637865062320348912.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 137,
+                            "w": 9,
+                            "o": 20,
+                            "inning": "Malaysia Inning 1"
+                        },
+                        {
+                            "r": 125,
+                            "w": 7,
+                            "o": 20,
+                            "inning": "Indonesia Inning 1"
+                        }
+                    ],
+                    "series_id": "d600412c-66dd-4bb0-a32d-daf327a381de",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "526e3385-009c-41a3-a043-edd394cf8623",
+                    "name": "Malaysia vs Indonesia, 1st T20I, Indonesia tour of Malaysia, 2026",
+                    "matchType": "t20",
+                    "status": "Malaysia won by 6 wkts",
+                    "venue": "Bayuemas Oval, Kuala Lumpur",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T01:30:00",
+                    "teams": [
+                        "Malaysia",
+                        "Indonesia"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Indonesia",
+                            "shortname": "IDN",
+                            "img": "https://g.cricapi.com/iapi/614-637928918114057334.png?w=48"
+                        },
+                        {
+                            "name": "Malaysia",
+                            "shortname": "MAL",
+                            "img": "https://g.cricapi.com/iapi/625-637865062320348912.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 87,
+                            "w": 6,
+                            "o": 20,
+                            "inning": "Indonesia Inning 1"
+                        },
+                        {
+                            "r": 88,
+                            "w": 4,
+                            "o": 10.4,
+                            "inning": "Malaysia Inning 1"
+                        }
+                    ],
+                    "series_id": "d600412c-66dd-4bb0-a32d-daf327a381de",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "a363e2ce-11ca-48a8-b731-ffbf6eb84081",
+                    "name": "Italy Women vs Nepal Women, 20th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "Nepal Women won by 8 wkts (7 overs game due to rain)",
+                    "venue": "Gahanga B Ground, Kigali City",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T11:50:00",
+                    "teams": [
+                        "Italy Women",
+                        "Nepal Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Italy Women",
+                            "shortname": "IT-W",
+                            "img": "https://g.cricapi.com/iapi/3002-638040162790985209.webp?w=48"
+                        },
+                        {
+                            "name": "Nepal Women",
+                            "shortname": "NEPW",
+                            "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 36,
+                            "w": 6,
+                            "o": 7,
+                            "inning": "Italy Women Inning 1"
+                        },
+                        {
+                            "r": 40,
+                            "w": 2,
+                            "o": 3.3,
+                            "inning": "Nepal Women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "4ac5ddd5-4877-4cb6-914b-615dae82569d",
+                    "name": "Rwanda Women vs United States of America Women, 19th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "No result due to rain",
+                    "venue": "Gahanga B Ground, Kigali City",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T07:00:00",
+                    "teams": [
+                        "Rwanda Women",
+                        "United States of America Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Rwanda Women",
+                            "shortname": "RW",
+                            "img": "https://g.cricapi.com/iapi/4218-638101636238742992.webp?w=48"
+                        },
+                        {
+                            "name": "United States of America Women",
+                            "shortname": "USW",
+                            "img": "https://g.cricapi.com/iapi/93-637877085206398451.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 62,
+                            "w": 4,
+                            "o": 15.3,
+                            "inning": "united states of america women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "db50d4e3-a86a-4a71-b300-ebe2026cea10",
+                    "name": "Nepal Women vs Vanuatu Women, 18th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "Nepal Women won by 83 runs",
+                    "venue": "Gahanga International Cricket Stadium, Kigali City",
+                    "date": "2026-04-30",
+                    "dateTimeGMT": "2026-04-30T11:50:00",
+                    "teams": [
+                        "Nepal Women",
+                        "Vanuatu Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Nepal Women",
+                            "shortname": "NEPW",
+                            "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+                        },
+                        {
+                            "name": "Vanuatu Women",
+                            "shortname": "VAN-W",
+                            "img": "https://g.cricapi.com/iapi/2551-638004821092331389.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 132,
+                            "w": 3,
+                            "o": 20,
+                            "inning": "nepal women Inning 1"
+                        },
+                        {
+                            "r": 49,
+                            "w": 10,
+                            "o": 16.4,
+                            "inning": "Nepal Women,Vanuatu Women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "0b9f3a23-0c7b-402b-a3ed-43ee057e048d",
+                    "name": "Italy Women vs United States of America Women, 17th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "United States of America Women won by 9 wkts",
+                    "venue": "Gahanga International Cricket Stadium, Kigali City",
+                    "date": "2026-04-30",
+                    "dateTimeGMT": "2026-04-30T07:00:00",
+                    "teams": [
+                        "Italy Women",
+                        "United States of America Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Italy Women",
+                            "shortname": "IT-W",
+                            "img": "https://g.cricapi.com/iapi/3002-638040162790985209.webp?w=48"
+                        },
+                        {
+                            "name": "United States of America Women",
+                            "shortname": "USW",
+                            "img": "https://g.cricapi.com/iapi/93-637877085206398451.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 99,
+                            "w": 8,
+                            "o": 20,
+                            "inning": "italy women Inning 1"
+                        },
+                        {
+                            "r": 101,
+                            "w": 1,
+                            "o": 16.1,
+                            "inning": "Italy Women,United States of America Women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "412016db-4431-41d9-bd54-3058d46c5315",
+                    "name": "Italy Women vs Vanuatu Women, 16th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "Italy Women won by 8 runs (DLS Method)",
+                    "venue": "Gahanga B Ground, Kigali City",
+                    "date": "2026-04-28",
+                    "dateTimeGMT": "2026-04-28T11:50:00",
+                    "teams": [
+                        "Italy Women",
+                        "Vanuatu Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Italy Women",
+                            "shortname": "IT-W",
+                            "img": "https://g.cricapi.com/iapi/3002-638040162790985209.webp?w=48"
+                        },
+                        {
+                            "name": "Vanuatu Women",
+                            "shortname": "VAN-W",
+                            "img": "https://g.cricapi.com/iapi/2551-638004821092331389.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 153,
+                            "w": 2,
+                            "o": 20,
+                            "inning": "Vanuatu Women Inning 1"
+                        },
+                        {
+                            "r": 96,
+                            "w": 4,
+                            "o": 11.5,
+                            "inning": "Italy Women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "85ec99e1-7050-4aa4-9903-a029e8198fdd",
+                    "name": "Rwanda Women vs Nepal Women, 15th Match, ICC Womens T20I Challenge Trophy 2026",
+                    "matchType": "t20",
+                    "status": "Nepal Women won by 38 runs",
+                    "venue": "Gahanga B Ground, Kigali City",
+                    "date": "2026-04-28",
+                    "dateTimeGMT": "2026-04-28T07:00:00",
+                    "teams": [
+                        "Rwanda Women",
+                        "Nepal Women"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Nepal Women",
+                            "shortname": "NEPW",
+                            "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+                        },
+                        {
+                            "name": "Rwanda Women",
+                            "shortname": "RW",
+                            "img": "https://g.cricapi.com/iapi/4218-638101636238742992.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 103,
+                            "w": 7,
+                            "o": 20,
+                            "inning": "nepal women Inning 1"
+                        },
+                        {
+                            "r": 65,
+                            "w": 10,
+                            "o": 17.4,
+                            "inning": "Rwanda Women,Nepal Women Inning 1"
+                        }
+                    ],
+                    "series_id": "99bdc653-7f47-4466-8d5e-5d43686c3c5a",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "60147c2f-3986-4b27-ae89-6e56f2db5d41",
+                    "name": "Nepal vs United Arab Emirates, 101st Match, ICC Cricket World Cup League Two 2023-27",
+                    "matchType": "odi",
+                    "status": "Nepal won by 6 runs (DLS method due to rain)",
+                    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T00:00:00",
+                    "teams": [
+                        "Nepal",
+                        "United Arab Emirates"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Nepal",
+                            "shortname": "NEP",
+                            "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+                        },
+                        {
+                            "name": "United Arab Emirates",
+                            "shortname": "UAE",
+                            "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 289,
+                            "w": 7,
+                            "o": 50,
+                            "inning": "nepal Inning 1"
+                        },
+                        {
+                            "r": 248,
+                            "w": 8,
+                            "o": 38,
+                            "inning": "Nepal,United Arab Emirates Inning 1"
+                        }
+                    ],
+                    "series_id": "7ac098a3-5d70-4c81-8e81-199edbeffc29",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "4210c10d-f87b-4552-8a53-377b3bcee7c0",
+                    "name": "Nepal vs Oman, 100th Match, ICC Cricket World Cup League Two 2023-27",
+                    "matchType": "odi",
+                    "status": "Oman won by 102 runs (DLS method due to rain)",
+                    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+                    "date": "2026-04-29",
+                    "dateTimeGMT": "2026-04-29T00:00:00",
+                    "teams": [
+                        "Nepal",
+                        "Oman"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Nepal",
+                            "shortname": "NEP",
+                            "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+                        },
+                        {
+                            "name": "Oman",
+                            "shortname": "OMAN",
+                            "img": "https://g.cricapi.com/iapi/64-637877083212505394.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 305,
+                            "w": 8,
+                            "o": 50,
+                            "inning": "oman Inning 1"
+                        },
+                        {
+                            "r": 155,
+                            "w": 7,
+                            "o": 36.5,
+                            "inning": "Nepal,Oman Inning 1"
+                        }
+                    ],
+                    "series_id": "7ac098a3-5d70-4c81-8e81-199edbeffc29",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "d2cceca7-65d7-441e-8483-4505fd7cd073",
+                    "name": "Chennai Super Kings vs Mumbai Indians, 44th Match, Indian Premier League 2026",
+                    "matchType": "t20",
+                    "status": "Mumbai Indians opt to bat",
+                    "venue": "MA Chidambaram Stadium, Chennai",
+                    "date": "2026-05-02",
+                    "dateTimeGMT": "2026-05-02T14:00:00",
+                    "teams": [
+                        "Chennai Super Kings",
+                        "Mumbai Indians"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Chennai Super Kings",
+                            "shortname": "CSK",
+                            "img": "https://g.cricapi.com/iapi/135-637852956181378533.png?w=48"
+                        },
+                        {
+                            "name": "Mumbai Indians",
+                            "shortname": "MI",
+                            "img": "https://g.cricapi.com/iapi/226-637852956375593901.png?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 90,
+                            "w": 2,
+                            "o": 10,
+                            "inning": "mumbai indians Inning 1"
+                        }
+                    ],
+                    "series_id": "87c62aac-bc3c-4738-ab93-19da0690488f",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": false
+                },
+                {
+                    "id": "3093f73b-639c-464c-8497-b6b238b5b9af",
+                    "name": "Rajasthan Royals vs Delhi Capitals, 43rd Match, Indian Premier League 2026",
+                    "matchType": "t20",
+                    "status": "Delhi Capitals won by 7 wkts",
+                    "venue": "Sawai Mansingh Stadium, Jaipur",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T14:00:00",
+                    "teams": [
+                        "Rajasthan Royals",
+                        "Delhi Capitals"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Delhi Capitals",
+                            "shortname": "DC",
+                            "img": "https://g.cricapi.com/iapi/148-637874596301457910.png?w=48"
+                        },
+                        {
+                            "name": "Rajasthan Royals",
+                            "shortname": "RR",
+                            "img": "https://g.cricapi.com/iapi/251-637852956607161886.png?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 225,
+                            "w": 6,
+                            "o": 20,
+                            "inning": "rajasthan royals Inning 1"
+                        },
+                        {
+                            "r": 226,
+                            "w": 3,
+                            "o": 19.1,
+                            "inning": "Rajasthan Royals,Delhi Capitals Inning 1"
+                        }
+                    ],
+                    "series_id": "87c62aac-bc3c-4738-ab93-19da0690488f",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "7e0789c4-6bdc-48da-a67f-49213f6d731e",
+                    "name": "Gujarat Titans vs Royal Challengers Bengaluru, 42nd Match, Indian Premier League 2026",
+                    "matchType": "t20",
+                    "status": "Gujarat Titans won by 4 wkts",
+                    "venue": "Narendra Modi Stadium, Ahmedabad",
+                    "date": "2026-04-30",
+                    "dateTimeGMT": "2026-04-30T14:00:00",
+                    "teams": [
+                        "Gujarat Titans",
+                        "Royal Challengers Bengaluru"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Gujarat Titans",
+                            "shortname": "GT",
+                            "img": "https://g.cricapi.com/iapi/172-637852957798476823.png?w=48"
+                        },
+                        {
+                            "name": "Royal Challengers Bengaluru",
+                            "shortname": "RCBW",
+                            "img": "https://g.cricapi.com/iapi/21439-638468478038395955.jpg?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 155,
+                            "w": 10,
+                            "o": 19.2,
+                            "inning": "Royal Challengers Bengaluru Inning 1"
+                        },
+                        {
+                            "r": 158,
+                            "w": 6,
+                            "o": 15.5,
+                            "inning": "Gujarat Titans Inning 1"
+                        }
+                    ],
+                    "series_id": "87c62aac-bc3c-4738-ab93-19da0690488f",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "05d33d50-3efe-42f9-98f7-1f363a2f153a",
+                    "name": "Mumbai Indians vs Sunrisers Hyderabad, 41st Match, Indian Premier League 2026",
+                    "matchType": "t20",
+                    "status": "Sunrisers Hyderabad won by 6 wkts",
+                    "venue": "Wankhede Stadium, Mumbai",
+                    "date": "2026-04-29",
+                    "dateTimeGMT": "2026-04-29T14:00:00",
+                    "teams": [
+                        "Mumbai Indians",
+                        "Sunrisers Hyderabad"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Mumbai Indians",
+                            "shortname": "MI",
+                            "img": "https://g.cricapi.com/iapi/226-637852956375593901.png?w=48"
+                        },
+                        {
+                            "name": "Sunrisers Hyderabad",
+                            "shortname": "SRH",
+                            "img": "https://g.cricapi.com/iapi/279-637852957609490368.png?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 243,
+                            "w": 5,
+                            "o": 20,
+                            "inning": "mumbai indians Inning 1"
+                        },
+                        {
+                            "r": 249,
+                            "w": 4,
+                            "o": 18.4,
+                            "inning": "Mumbai Indians,Sunrisers Hyderabad Inning 1"
+                        }
+                    ],
+                    "series_id": "87c62aac-bc3c-4738-ab93-19da0690488f",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "8fbd3678-6299-4e67-8c28-74d4952b6ae7",
+                    "name": "Punjab Kings vs Rajasthan Royals, 40th Match, Indian Premier League 2026",
+                    "matchType": "t20",
+                    "status": "Rajasthan Royals won by 6 wkts",
+                    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur, New Chandigarh",
+                    "date": "2026-04-28",
+                    "dateTimeGMT": "2026-04-28T14:00:00",
+                    "teams": [
+                        "Punjab Kings",
+                        "Rajasthan Royals"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Punjab Kings",
+                            "shortname": "PBKS",
+                            "img": "https://g.cricapi.com/iapi/247-637852956959778791.png?w=48"
+                        },
+                        {
+                            "name": "Rajasthan Royals",
+                            "shortname": "RR",
+                            "img": "https://g.cricapi.com/iapi/251-637852956607161886.png?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 222,
+                            "w": 4,
+                            "o": 20,
+                            "inning": "Punjab Kings Inning 1"
+                        },
+                        {
+                            "r": 228,
+                            "w": 4,
+                            "o": 19.2,
+                            "inning": "Rajasthan Royals Inning 1"
+                        }
+                    ],
+                    "series_id": "87c62aac-bc3c-4738-ab93-19da0690488f",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "dcc150f1-8fb3-4a5e-aa28-d9be585630f2",
+                    "name": "Islamabad United vs Hyderabad Kingsmen, Eliminator 2, Pakistan Super League 2026",
+                    "matchType": "t20",
+                    "status": "Hyderabad Kingsmen won by 2 runs",
+                    "venue": "Gaddafi Stadium, Lahore",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T14:00:00",
+                    "teams": [
+                        "Islamabad United",
+                        "Hyderabad Kingsmen"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Hyderabad Kingsmen",
+                            "shortname": "HK",
+                            "img": "https://h.cricapi.com/img/icon512.png"
+                        },
+                        {
+                            "name": "Islamabad United",
+                            "shortname": "ISU",
+                            "img": "https://g.cricapi.com/iapi/34-637992689284766336.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 186,
+                            "w": 5,
+                            "o": 20,
+                            "inning": "Hyderabad Kingsmen Inning 1"
+                        },
+                        {
+                            "r": 184,
+                            "w": 7,
+                            "o": 20,
+                            "inning": "Islamabad United Inning 1"
+                        }
+                    ],
+                    "series_id": "9aede005-627e-47d9-8cad-088c8f5585d7",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "890860f7-b996-48fa-9de8-c702ba22fc82",
+                    "name": "Multan Sultans vs Hyderabad Kingsmen, Eliminator 1, Pakistan Super League 2026",
+                    "matchType": "t20",
+                    "status": "Hyderabad Kingsmen won by 8 wkts",
+                    "venue": "Gaddafi Stadium, Lahore",
+                    "date": "2026-04-29",
+                    "dateTimeGMT": "2026-04-29T14:00:00",
+                    "teams": [
+                        "Multan Sultans",
+                        "Hyderabad Kingsmen"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Hyderabad Kingsmen",
+                            "shortname": "HK",
+                            "img": "https://h.cricapi.com/img/icon512.png"
+                        },
+                        {
+                            "name": "Multan Sultans",
+                            "shortname": "MS",
+                            "img": "https://g.cricapi.com/iapi/50-637991992950999418.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 159,
+                            "w": 9,
+                            "o": 20,
+                            "inning": "Multan Sultans Inning 1"
+                        },
+                        {
+                            "r": 162,
+                            "w": 2,
+                            "o": 15.2,
+                            "inning": "Hyderabad Kingsmen Inning 1"
+                        }
+                    ],
+                    "series_id": "9aede005-627e-47d9-8cad-088c8f5585d7",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "4bd67517-c68c-4cdf-8df0-2a4458e545ff",
+                    "name": "Peshawar Zalmi vs Islamabad United, Qualifier, Pakistan Super League 2026",
+                    "matchType": "t20",
+                    "status": "Peshawar Zalmi won by 70 runs",
+                    "venue": "National Stadium, Karachi",
+                    "date": "2026-04-28",
+                    "dateTimeGMT": "2026-04-28T14:00:00",
+                    "teams": [
+                        "Peshawar Zalmi",
+                        "Islamabad United"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Islamabad United",
+                            "shortname": "ISU",
+                            "img": "https://g.cricapi.com/iapi/34-637992689284766336.webp?w=48"
+                        },
+                        {
+                            "name": "Peshawar Zalmi",
+                            "shortname": "PSZ",
+                            "img": "https://g.cricapi.com/iapi/69-637992644554994835.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 221,
+                            "w": 7,
+                            "o": 20,
+                            "inning": "Peshawar Zalmi Inning 1"
+                        },
+                        {
+                            "r": 151,
+                            "w": 10,
+                            "o": 18.4,
+                            "inning": "Islamabad United Inning 1"
+                        }
+                    ],
+                    "series_id": "9aede005-627e-47d9-8cad-088c8f5585d7",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": true
+                },
+                {
+                    "id": "dfca171e-a760-4db7-8a28-aade6b726c2c",
+                    "name": "Kent vs Derbyshire, 14th Match, County Championship Division Two 2026",
+                    "matchType": "test",
+                    "status": "Day 2: 2nd Session - Derbyshire trail by 124 runs",
+                    "venue": "St Lawrence Ground, Canterbury",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T10:00:00",
+                    "teams": [
+                        "Kent",
+                        "Derbyshire"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Derbyshire",
+                            "shortname": "DERB",
+                            "img": "https://g.cricapi.com/iapi/1117-637889091569915358.webp?w=48"
+                        },
+                        {
+                            "name": "Kent",
+                            "shortname": "KENT",
+                            "img": "https://g.cricapi.com/iapi/1124-637885551212175895.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 352,
+                            "w": 10,
+                            "o": 89,
+                            "inning": "Kent Inning 1"
+                        },
+                        {
+                            "r": 228,
+                            "w": 7,
+                            "o": 53,
+                            "inning": "Derbyshire Inning 1"
+                        }
+                    ],
+                    "series_id": "dfe730c5-873d-44ce-955c-00d82716749b",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": false
+                },
+                {
+                    "id": "6d8a26b7-6553-47b8-a082-0f32b2ba625e",
+                    "name": "Northamptonshire vs Worcestershire, 15th Match, County Championship Division Two 2026",
+                    "matchType": "test",
+                    "status": "Day 2: 2nd Session - Northamptonshire trail by 103 runs",
+                    "venue": "County Ground, Northampton",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T10:00:00",
+                    "teams": [
+                        "Northamptonshire",
+                        "Worcestershire"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Northamptonshire",
+                            "shortname": "NOR",
+                            "img": "https://g.cricapi.com/iapi/1129-637885551856435418.webp?w=48"
+                        },
+                        {
+                            "name": "Worcestershire",
+                            "shortname": "WRCS",
+                            "img": "https://g.cricapi.com/iapi/1138-637889091123850841.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 306,
+                            "w": 10,
+                            "o": 79.1,
+                            "inning": "worcestershire Inning 1"
+                        },
+                        {
+                            "r": 203,
+                            "w": 3,
+                            "o": 62.5,
+                            "inning": "Northamptonshire,Worcestershire Inning 1"
+                        }
+                    ],
+                    "series_id": "dfe730c5-873d-44ce-955c-00d82716749b",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": false
+                },
+                {
+                    "id": "015bf01b-9431-4343-b0b5-006ded9f4eea",
+                    "name": "Middlesex vs Durham, 16th Match, County Championship Division Two 2026",
+                    "matchType": "test",
+                    "status": "Day 2: 2nd Session - Durham trail by 418 runs",
+                    "venue": "Lord's, London",
+                    "date": "2026-05-01",
+                    "dateTimeGMT": "2026-05-01T10:00:00",
+                    "teams": [
+                        "Middlesex",
+                        "Durham"
+                    ],
+                    "teamInfo": [
+                        {
+                            "name": "Durham",
+                            "shortname": "DURH",
+                            "img": "https://g.cricapi.com/iapi/1118-637889090599643548.webp?w=48"
+                        },
+                        {
+                            "name": "Middlesex",
+                            "shortname": "MDX",
+                            "img": "https://g.cricapi.com/iapi/1127-637889091340507643.webp?w=48"
+                        }
+                    ],
+                    "score": [
+                        {
+                            "r": 430,
+                            "w": 10,
+                            "o": 141,
+                            "inning": "middlesex Inning 1"
+                        },
+                        {
+                            "r": 12,
+                            "w": 0,
+                            "o": 3,
+                            "inning": "Middlesex,Durham Inning 1"
+                        }
+                    ],
+                    "series_id": "dfe730c5-873d-44ce-955c-00d82716749b",
+                    "fantasyEnabled": true,
+                    "bbbEnabled": false,
+                    "hasSquad": true,
+                    "matchStarted": true,
+                    "matchEnded": false
+                }
+            ],
+            "status": "success",
+            "info": {
+                "hitsToday": 1,
+                "hitsUsed": 1,
+                "hitsLimit": 100,
+                "credits": 0,
+                "server": 7,
+                "offsetRows": 0,
+                "totalRows": 34,
+                "queryTime": 44.3569,
+                "s": 0,
+                "cache": 1
+            }
+        }
+    }
+}

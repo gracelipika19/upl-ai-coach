@@ -1,0 +1,9 @@
+[
+    {
+        "match": "PBKS vs GT",
+        "category": "Winner",
+        "predicted": "GT",
+        "actual": "GT",
+        "is_correct": true
+    }
+]
