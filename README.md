@@ -133,15 +133,11 @@ GEMINI_API_KEY=your_key_here
 
 ## 📸 Demo
 
-👉 (Add your demo video link here)
+👉https://drive.google.com/drive/folders/1Bar3Hd7xU6VkOOE3wbIz7h-r2iHSjBi8?usp=drive_link
 
 ---
 
-## 🌐 Live App
 
-👉 (Add Streamlit deployment link if available)
-
----
 
 ## 📊 Future Improvements
 
